@@ -24,11 +24,11 @@ An enthusiastic **Application Security Researcher & Penetration Tester** dedicat
 
 ---
 
-## 📂 Featured Security Repositories & Research
+## 📂 📂 Featured Security Repositories & Research
 
-* 📄 **[Security-Writeups](./Security-Writeups)** *(Highly Recommended)*
-    * A curated archive of deeply analyzed, completely sanitized case studies detailing real-world security findings (including Critical SSRF, IDOR, and CORS flaws) demonstrating my reporting style, vulnerability impact assessment, and remediation engineering capabilities.
-* ⚙️ **[Security-Automation-Scripts](./)**
+* 📄 **[Security-Writeups](https://github.com/pelumiokenn731/Security-Writeups)** *(Highly Recommended)*
+    * A curated archive of deeply analyzed, completely sanitized case studies detailing real-world security findings (including Critical SSRF, IDOR/BAC, Tenant Hijacking, and OAuth Data Leaks) demonstrating my reporting style, vulnerability impact assessment, and remediation engineering capabilities.
+* ⚙️ **[Security-Automation-Scripts](https://github.com/pelumiokenn731/Security-Automation-Scripts)**
     * Custom Python wrappers, tools, and automation workflows designed to scale up open-source reconnaissance tools and efficiently manage penetration testing session state.
 
 ---
